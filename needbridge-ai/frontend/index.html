@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeedBridge AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>NeedBridge AI</b><span><a href="#analyze">Analyze</a><a href="#past">History</a></span></nav>
+<header><h1>From problem to next step.</h1><p>Describe an everyday problem in your own words.</p></header>
+<main>
+  <section id="analyze" class="card">
+    <label for="text">What do you need help with?</label>
+    <textarea id="text" rows="4" maxlength="1000" placeholder="My electricity bill is unusually high."></textarea>
+    <button id="go">Analyze</button>
+    <p id="error" role="alert"></p>
+  </section>
+  <section id="result" class="card" hidden></section>
+  <section id="past" class="card">
+    <div class="row"><h2>History</h2><button id="clear" class="ghost">Clear history</button></div>
+    <div id="list"></div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

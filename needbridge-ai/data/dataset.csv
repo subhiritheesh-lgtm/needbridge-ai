@@ -1,0 +1,417 @@
+text,category
+My scholarship amount has not been credited even though it was approved,education_support
+I cannot download my exam hall ticket,education_support
+My semester marks are shown wrongly on the result portal,education_support
+How do I apply for an education loan,education_support
+The college has not issued my transfer certificate,education_support
+I missed the last date for exam registration,education_support
+My attendance is calculated incorrectly by the department,education_support
+I need help finding a scholarship for engineering students,education_support
+The online course platform will not let me join my class,education_support
+My revaluation result is still pending,education_support
+I am struggling to understand my maths subject and need tutoring,education_support
+The school fee concession request was not processed,education_support
+My admission status has not been updated,education_support
+I did not receive my study materials from the university,education_support
+Which documents does the scholarship committee want from students,education_support
+My internal marks were not uploaded by the teacher,education_support
+I want to change my elective course,education_support
+The library has blocked my student account,education_support
+I failed two papers and want to know about supplementary exams,education_support
+My degree certificate is delayed by the university,education_support
+The hostel allotment for students has not been announced,education_support
+I cannot log in to the student portal before my exam,education_support
+How can I get career counselling after twelfth standard,education_support
+My project guide is not responding and submission is near,education_support
+I have had a high fever for three days,healthcare_services
+My father has severe chest pain and is sweating,healthcare_services
+I need to book an appointment with a skin doctor,healthcare_services
+Where can I get a vaccination for my baby,healthcare_services
+The hospital has not given me my lab test report,healthcare_services
+I ran out of my blood pressure tablets,healthcare_services
+I feel dizzy and weak every morning,healthcare_services
+My child swallowed something and is having trouble breathing,healthcare_services
+How do I find a government hospital nearby,healthcare_services
+I have a toothache that keeps me awake,healthcare_services
+My health insurance card is not accepted at the clinic,healthcare_services
+I need an ambulance for an accident victim,healthcare_services
+I have been feeling very stressed and cannot sleep,healthcare_services
+The pharmacy gave me the wrong medicine,healthcare_services
+My grandmother needs physiotherapy at home,healthcare_services
+I have stomach pain after eating,healthcare_services
+Where can I donate blood this week,healthcare_services
+My eyes are red and itching,healthcare_services
+The doctor was not available at the primary health centre,healthcare_services
+I want a second opinion about my surgery,healthcare_services
+My wound is swollen and leaking pus,healthcare_services
+I need a medical certificate for sick leave,healthcare_services
+A dog bit my brother this evening,healthcare_services
+I am pregnant and need to schedule a checkup,healthcare_services
+The street light near my house is not working,public_services
+Garbage has not been collected for a week,public_services
+There is a huge pothole on the main road,public_services
+We are not getting drinking water supply in our area,public_services
+The drainage is overflowing onto the street,public_services
+A fallen tree is blocking the road,public_services
+The bus to our village has stopped running,public_services
+Stray dogs are troubling people in our colony,public_services
+Mosquitoes are breeding in stagnant water near the park,public_services
+The public toilet at the bus stand is very dirty,public_services
+An electric wire is hanging low over the footpath,public_services
+There has been a power cut in our street since morning,public_services
+The water pipe on our road is broken and leaking,public_services
+The government office keeps delaying our community complaint,public_services
+Loudspeakers are disturbing residents late at night,public_services
+The traffic signal at the junction is broken,public_services
+Our ward needs a new dustbin,public_services
+Construction waste has been dumped beside the school,public_services
+The park benches and lights are damaged,public_services
+An open manhole is dangerous for children,public_services
+Sewage smell is coming from the canal,public_services
+The road has not been repaired after pipeline work,public_services
+Trees need trimming near the power lines,public_services
+The ration shop is closed during working hours,public_services
+I lost my Aadhaar card,document_guidance
+How do I apply for a new passport,document_guidance
+There is a spelling mistake in my name on my PAN card,document_guidance
+I need a birth certificate for my daughter,document_guidance
+How can I renew my driving licence,document_guidance
+What documents are needed for an income certificate,document_guidance
+My community certificate application is pending,document_guidance
+I want to change the address on my voter ID,document_guidance
+How do I get a marriage certificate,document_guidance
+My date of birth is wrong in my school records and Aadhaar,document_guidance
+I need to apply for a nativity certificate,document_guidance
+My passport is about to expire,document_guidance
+How do I link my PAN with Aadhaar,document_guidance
+I misplaced my original property papers,document_guidance
+I need an attested copy of my mark sheet for a visa,document_guidance
+My ration card does not include my newborn,document_guidance
+How to get a death certificate for my grandfather,document_guidance
+My residence certificate was rejected,document_guidance
+I need a police clearance certificate for a job abroad,document_guidance
+The photo on my ID card needs to be updated,document_guidance
+How can I transfer vehicle registration to my name,document_guidance
+I need an affidavit to correct my surname,document_guidance
+Where do I submit the legal heir certificate form,document_guidance
+My driving licence was stolen along with my wallet,document_guidance
+My electricity bill is unusually high,billing_payments
+Money was debited twice for the same order,billing_payments
+My payment failed but the amount was deducted,billing_payments
+I have not received my refund yet,billing_payments
+The mobile recharge did not get credited,billing_payments
+I was charged a late fee even though I paid on time,billing_payments
+My water tax receipt is not generated,billing_payments
+The shop billed me for an item I did not buy,billing_payments
+My UPI transaction is stuck as pending,billing_payments
+I want to dispute a charge on my credit card statement,billing_payments
+The broadband company is billing me after cancellation,billing_payments
+My gas cylinder subsidy payment is missing,billing_payments
+I paid the wrong electricity consumer number,billing_payments
+The EMI was deducted two times this month,billing_payments
+My subscription renewed automatically without notice,billing_payments
+I need a duplicate invoice for my purchase,billing_payments
+The toll amount was deducted wrongly from my FASTag,billing_payments
+My meter reading on the bill is incorrect,billing_payments
+How can I pay property tax online,billing_payments
+The hospital bill has extra charges,billing_payments
+The ATM did not give cash but my account was debited,billing_payments
+My salary account has unexplained service charges,billing_payments
+The cancelled ticket amount has not come back,billing_payments
+I cannot pay my phone bill on the app,billing_payments
+Someone hacked my social media account,digital_safety
+I shared my OTP with a caller and money is gone,digital_safety
+I received a suspicious link saying I won a lottery,digital_safety
+A fake profile is using my photos,digital_safety
+Someone is threatening to leak my private pictures,digital_safety
+I think my phone has a virus,digital_safety
+I clicked a phishing email and entered my password,digital_safety
+An unknown person keeps harassing me online,digital_safety
+My email password was changed without my knowledge,digital_safety
+A caller pretending to be from the bank asked for my card PIN,digital_safety
+I installed an unknown app and now see strange pop ups,digital_safety
+My WhatsApp is sending messages I did not write,digital_safety
+I was cheated by a fake shopping website,digital_safety
+How do I make my passwords stronger,digital_safety
+I got a message asking for KYC update with a link,digital_safety
+My child is being bullied on the internet,digital_safety
+Someone created a fake job offer and asked for money,digital_safety
+My SIM stopped working and I suspect a swap fraud,digital_safety
+Is this public wifi safe for banking,digital_safety
+A stranger is tracking my location through an app,digital_safety
+My files are locked and someone demands ransom,digital_safety
+I see login alerts from another city,digital_safety
+A scammer used my identity to take a loan,digital_safety
+Someone is impersonating me to ask friends for money,digital_safety
+how do I apply for a scholarship,education_support
+guide me to apply for college admission,education_support
+my stipend is pending,education_support
+fellowship amount not received,education_support
+college has not given my bonafide letter,education_support
+I need notes for my semester exam,education_support
+exam timetable is not announced,education_support
+I want to change my college branch,education_support
+my school refuses to issue marks card,education_support
+how to register for supplementary exam,education_support
+result shows absent for an exam I wrote,education_support
+I need help with my studies,education_support
+which course should I choose after plus two,education_support
+the teacher is not taking classes,education_support
+internship approval from college is pending,education_support
+hostel fee waiver for students,education_support
+my assignment submission portal is closed,education_support
+I want to rejoin school after a break,education_support
+counselling date for engineering admission,education_support
+student bus pass from college,education_support
+my back hurts while sitting,healthcare_services
+joint pain in my leg,healthcare_services
+I have a bad cough and cold,healthcare_services
+headache for many days,healthcare_services
+my son has vomiting and loose motion,healthcare_services
+skin rash is spreading,healthcare_services
+I need a blood test,healthcare_services
+which hospital treats heart problems,healthcare_services
+how to book a doctor appointment online,healthcare_services
+my blood sugar is very high,healthcare_services
+I feel anxious and depressed,healthcare_services
+I broke my arm after falling,healthcare_services
+where to get free medicines,healthcare_services
+I need an eye checkup,healthcare_services
+snake bite what should I do,healthcare_services
+my ear is paining,healthcare_services
+nurse was rude at the government hospital,healthcare_services
+how to apply for health insurance treatment,healthcare_services
+elderly person needs home care,healthcare_services
+I cannot breathe properly at night,healthcare_services
+street lamp is broken,public_services
+the lane is completely dark at night,public_services
+no water in our taps,public_services
+low water pressure in our street,public_services
+drain is blocked and smells bad,public_services
+garbage truck never comes to our lane,public_services
+road is full of holes,public_services
+flooding near our house after rain,public_services
+how to complain to the municipality,public_services
+bus stop has no shelter,public_services
+electricity is cut frequently in our village,public_services
+transformer is making sparks,public_services
+dead animal lying on the road,public_services
+encroachment is blocking the footpath,public_services
+how to get a new water connection,public_services
+park is not maintained,public_services
+cows roaming on the highway,public_services
+the public library is always closed,public_services
+noise from a factory disturbs the area,public_services
+request for a speed breaker near school,public_services
+how do I apply for a bank passbook,document_guidance
+I lost my bank passbook and need a new one,document_guidance
+guide me in opening a savings account,document_guidance
+what papers are needed for a new account,document_guidance
+how to apply for an ATM card,document_guidance
+how to get a PAN card,document_guidance
+steps to apply for a ration card,document_guidance
+I want to apply for a voter ID,document_guidance
+how can I get an income certificate,document_guidance
+guide me to apply for a community certificate,document_guidance
+how to apply for a learner licence,document_guidance
+I need a land ownership record,document_guidance
+how to update my mobile number in Aadhaar,document_guidance
+apply for senior citizen card,document_guidance
+disability certificate application process,document_guidance
+where to get a patta for my land,document_guidance
+how to apply for a first graduate certificate,document_guidance
+name change in gazette,document_guidance
+KYC documents to submit at the bank branch,document_guidance
+how to get a duplicate certificate,document_guidance
+bank deducted money without reason,billing_payments
+the amount was taken from my account but order failed,billing_payments
+I was charged twice,billing_payments
+refund is delayed,billing_payments
+my bill is higher than usual,billing_payments
+wrong amount on my water bill,billing_payments
+how to pay my electricity bill online,billing_payments
+minimum balance penalty in my account,billing_payments
+the company overcharged me,billing_payments
+cashback not credited,billing_payments
+I sent money to the wrong person,billing_payments
+loan interest charged is incorrect,billing_payments
+my payment is not reflected,billing_payments
+net banking transfer is pending,billing_payments
+I want a receipt for the fee I paid,billing_payments
+DTH recharge failed,billing_payments
+how to cancel autopay,billing_payments
+the hotel added extra charges,billing_payments
+insurance premium deducted twice,billing_payments
+the seller is not returning my advance,billing_payments
+someone is blackmailing me online,digital_safety
+a stranger is sending abusive messages,digital_safety
+my account has been hacked,digital_safety
+fake account using my name,digital_safety
+I got a call asking for my OTP,digital_safety
+received a fraud message about blocked bank account,digital_safety
+someone used my card without permission online,digital_safety
+I downloaded a suspicious app,digital_safety
+my photos were morphed and shared,digital_safety
+an unknown login to my account,digital_safety
+how to stay safe from online scams,digital_safety
+someone is stalking me on social media,digital_safety
+fake investment app took my money,digital_safety
+I forgot to log out on a cyber cafe computer,digital_safety
+a popup says my computer is infected,digital_safety
+parcel scam caller claims police case,digital_safety
+my data was leaked,digital_safety
+child is chatting with a stranger online,digital_safety
+QR code scam took money,digital_safety
+how to secure my phone,digital_safety
+scholarship application rejected without reason,education_support
+when will the scholarship be credited,education_support
+my fee payment is not showing in college portal,education_support
+hall ticket not issued due to fee dues,education_support
+my marksheet has wrong marks,education_support
+how to apply for revaluation,education_support
+arrear exam registration date,education_support
+college is not returning my original certificates,education_support
+i need guidance to choose a career,education_support
+which entrance exam is needed for medicine,education_support
+i cannot understand physics concepts,education_support
+online class link is not working,education_support
+school admission for my child,education_support
+right to education seat application,education_support
+my thesis submission got delayed,education_support
+lab record marks not added,education_support
+placement training not provided,education_support
+college bus is always late for class,education_support
+a senior is ragging me in college,education_support
+professor refuses to sign my project report,education_support
+skill development courses for students,education_support
+study abroad guidance after degree,education_support
+fees are too high i need financial aid for college,education_support
+my student id card is not issued,education_support
+transfer to another school in middle of year,education_support
+i feel chest tightness,healthcare_services
+my sister has fits,healthcare_services
+high blood pressure reading today,healthcare_services
+i have been losing weight suddenly,healthcare_services
+my eyes are blurry,healthcare_services
+there is swelling in my feet,healthcare_services
+i got burnt by hot water,healthcare_services
+food poisoning after eating outside,healthcare_services
+my baby is crying and has fever,healthcare_services
+i need a dentist,healthcare_services
+where is the nearest eye hospital,healthcare_services
+how to get a disability medical checkup,healthcare_services
+i cannot sleep at night due to worry,healthcare_services
+my periods are irregular,healthcare_services
+need blood urgently for surgery,healthcare_services
+the clinic is closed in our village,healthcare_services
+doctor prescribed medicine is not available,healthcare_services
+i want to consult a child specialist,healthcare_services
+dengue symptoms in my family,healthcare_services
+my neck is stiff and painful,healthcare_services
+allergy and sneezing every day,healthcare_services
+i fell from bike and my head hurts,healthcare_services
+how to quit smoking,healthcare_services
+diabetes diet advice from doctor,healthcare_services
+hospital refused to admit the patient,healthcare_services
+the street is dark because lights are off,public_services
+drinking water is muddy and smells,public_services
+water supply timing is irregular,public_services
+pipeline burst and water is wasted,public_services
+the drain is not cleaned for months,public_services
+garbage is burnt near houses,public_services
+the road collapsed after heavy rain,public_services
+no bus facility to our school route,public_services
+the signal light is not working,public_services
+public tap is damaged,public_services
+voltage fluctuation is damaging appliances,public_services
+electric pole is about to fall,public_services
+tree fell on the power line,public_services
+public toilet has no water,public_services
+stray cattle blocking the road,public_services
+dogs bite people in our street often,public_services
+mosquito fogging has not been done,public_services
+the lake is filled with waste,public_services
+illegal parking blocks our gate,public_services
+government hospital road needs repair,public_services
+request for new street light in our area,public_services
+ration shop gives less quantity,public_services
+the community hall is damaged,public_services
+rain water drain is missing,public_services
+who should i complain to about open pit,public_services
+how to apply for aadhaar for my child,document_guidance
+change mobile number linked with aadhaar,document_guidance
+my voter id has wrong photo,document_guidance
+apply duplicate pan card,document_guidance
+how to get a duplicate driving license,document_guidance
+documents required for passport renewal,document_guidance
+correction of spelling in birth certificate,document_guidance
+apply for income certificate online,document_guidance
+obc certificate application,document_guidance
+how to get legal heir certificate,document_guidance
+lost my school transfer certificate and need duplicate,document_guidance
+need a nativity proof for college admission,document_guidance
+marriage registration procedure,document_guidance
+how to get encumbrance certificate for house,document_guidance
+change address in ration card,document_guidance
+add family member to ration card,document_guidance
+how to open a bank account for a minor,document_guidance
+update nominee in bank account,document_guidance
+submit kyc to my bank,document_guidance
+apply for new cheque book,document_guidance
+how to get life certificate for pension,document_guidance
+old age pension application documents,document_guidance
+how to apply for widow pension,document_guidance
+attestation of documents for job,document_guidance
+how to register a small business,document_guidance
+my electricity charge doubled this month,billing_payments
+meter shows wrong reading,billing_payments
+bill not received this month,billing_payments
+paid bill but it still shows due,billing_payments
+online payment got failed twice,billing_payments
+money cut but recharge not done,billing_payments
+refund for cancelled order not credited,billing_payments
+train ticket refund pending,billing_payments
+deducted amount not returned by atm,billing_payments
+unknown charge in my bank statement,billing_payments
+annual fee charged on free credit card,billing_payments
+emi bounce penalty is unfair,billing_payments
+the seller sent wrong item and will not refund,billing_payments
+i paid extra to the shopkeeper,billing_payments
+how to get a gst bill,billing_payments
+property tax amount is wrong,billing_payments
+water charges are very high,billing_payments
+mobile postpaid bill has extra charges,billing_payments
+wifi bill charged for days without service,billing_payments
+gym will not return my deposit,billing_payments
+landlord is not returning advance amount,billing_payments
+insurance claim amount not paid,billing_payments
+upi payment went to wrong number,billing_payments
+subscription money auto debited,billing_payments
+salary not credited to my account,billing_payments
+my facebook password is not working after someone changed it,digital_safety
+someone sends me threatening messages,digital_safety
+i clicked an unknown link and my phone is acting strange,digital_safety
+caller said i won a prize and asked for fee,digital_safety
+fake customer care number cheated me,digital_safety
+someone cloned my atm card,digital_safety
+my otp was shared by mistake,digital_safety
+loan app is harassing my contacts,digital_safety
+a stranger is asking for my photos,digital_safety
+my classmate posted my photo without permission,digital_safety
+fake news about me is spreading in a group,digital_safety
+i received a digital arrest call from fake police,digital_safety
+my telegram has strange messages,digital_safety
+online job asks me to pay registration fee,digital_safety
+how to report a fake website,digital_safety
+how to protect my aadhaar from misuse,digital_safety
+my camera turns on by itself,digital_safety
+virus deleted my files,digital_safety
+spam calls and fraud sms every day,digital_safety
+someone is spying on my phone,digital_safety
+cyber bullying in online game,digital_safety
+how to enable two step verification,digital_safety
+my gmail recovery number was changed,digital_safety
+a seller took payment online and blocked me,digital_safety
+deepfake video of my sister is circulating,digital_safety
+a person has fainted at home,healthcare_services
+my grandfather collapsed and is not responding,healthcare_services

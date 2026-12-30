@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NeedBridge AI</title><link rel="stylesheet" href="/static/style.css"></head>
+<body class="app">
+<nav><h2>🌉 NeedBridge <em>AI</em></h2>
+  <a href="#dashboard">🏠 Dashboard</a><a href="#analyze">✨ Analyze Problem</a><a href="#history">🕘 My History</a>
+  <a href="#about">ℹ️ About NeedBridge</a><a href="#profile">👤 Profile</a><a href="#" id="logout">🚪 Logout</a></nav>
+<main>
+  <header><div><h2 id="welcome"></h2><small id="date"></small></div><a href="#profile" id="avatar"></a></header>
+  <section class="hero view dashboard analyze"><h1>How can we help you today?</h1>
+    <p>Describe an everyday problem and get a category with clear next steps.</p>
+    <div class="ask"><textarea id="text" rows="4" maxlength="1000" placeholder="Example: I want to apply for a bank passbook."></textarea>
+    <button id="go">Analyze Problem →</button></div><p id="msg" role="alert"></p></section>
+  <section id="result" class="card" hidden></section>
+  <div class="grid view dashboard" id="stats"></div>
+  <h3 class="view dashboard">What we can help with</h3>
+  <div class="grid cats view dashboard" id="cats"></div>
+  <section class="card view dashboard history"><h3>Recent activity</h3><div id="list"></div>
+    <a href="#history" class="view dashboard">View complete history →</a>
+    <button id="clear" class="view history">Clear history</button></section>
+  <section class="card view about"><h3>About NeedBridge</h3><p>A machine learning model sorts your text into six categories. The suggested steps are written guidance for that category, not medical or legal advice.</p></section>
+  <section class="card view profile"><h3>Profile</h3><p id="who"></p></section>
+</main>
+<script src="/static/script.js"></script></body></html>
